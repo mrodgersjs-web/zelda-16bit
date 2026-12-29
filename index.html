@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <title>Zelda 16-Bit Edition — Clean-Room SNES Tribute</title>
+  <meta name="description" content="A 100% clean-room 16-bit SNES-era action-adventure. Play the 8-Bit, 16-Bit and 64-Bit eras side by side.">
+  <meta name="theme-color" content="#080b16">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon-180.png">
+  <link rel="icon" type="image/png" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <div class="brand"><span class="tri">▲</span><span class="word">ZELDA</span><span class="ed">16-BIT</span></div>
+      <nav class="tools">
+        <button id="btn-sound" class="tool" type="button" aria-label="Toggle sound"><span class="ico">♪</span> <span class="lbl">SOUND</span></button>
+        <button id="btn-crt" class="tool" type="button" aria-label="Toggle CRT filter"><span class="ico">▦</span> CRT</button>
+        <a class="tool gold" href="./compare.html" aria-label="Compare all eras"><span class="long">8 · 16 · 64 </span>ERAS</a>
+      </nav>
+    </header>
+    <main class="stage">
+      <div class="screen-wrap" id="screen-wrap">
+        <canvas id="game-canvas" width="448" height="252" aria-label="16-bit game screen"></canvas>
+      </div>
+      <div class="controls" id="controls">
+        <div class="pad" id="stick" aria-label="Movement joystick">
+          <span class="pad-glow"></span>
+          <span class="pad-knob" id="stick-knob"></span>
+        </div>
+        <div class="mid">
+          <button id="btn-select" class="pill" type="button">MAP</button>
+          <button id="btn-start" class="pill" type="button">START</button>
+        </div>
+        <div class="ab">
+          <button id="btn-b" class="btn-b" type="button">B</button>
+          <button id="btn-a" class="btn-a" type="button">A</button>
+        </div>
+      </div>
+      <div class="tip">A: SWORD · HOLD A: SPIN · B: BOW / BOMB · START: PAUSE · MAP: MODE-7</div>
+    </main>
+  </div>
+  <script src="./js/fb.js"></script>
+  <script src="./js/art.js"></script>
+  <script src="./js/objects.js"></script>
+  <script src="./js/sprites.js"></script>
+  <script src="./js/world.js"></script>
+  <script src="./js/audio.js"></script>
+  <script src="./js/game.js"></script>
+  <script src="./js/ui.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>
